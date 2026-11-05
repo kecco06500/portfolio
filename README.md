@@ -2,7 +2,7 @@
 
 Welcome to my programmatic animation portfolio. I am a Mathematics for Engineering undergraduate and a self-taught Manim developer. This repository contains the source code for my mathematical animations, focusing on clear visual storytelling, object-oriented architecture, and rigorous analytical accuracy.
 
-Currently, I develop programmatic visualizations for the Math Outreach Team at Politecnico di Torino (*KerPolito*, 7k+ followers), translating complex university-level topics into accessible digital content.
+I previously contributed mathematical animations in Python and Manim to KerPoliTO, the mathematics outreach team at Politecnico di Torino, including integral visualizations for the Integration Bee.
 
 ---
 
